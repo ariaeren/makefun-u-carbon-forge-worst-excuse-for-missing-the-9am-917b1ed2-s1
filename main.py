@@ -3,8 +3,7 @@
 import os
 
 EXCUSE = (
-    "I missed standup because I was fixing the printer, which is not my job, "
-    "and now it is."
+    "I missed standup because I was twenty minutes into a two-minute fix."
 )
 
 
