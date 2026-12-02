@@ -3,8 +3,8 @@
 import os
 
 EXCUSE = (
-    "I missed standup because I was trying to reproduce a bug that only happens "
-    "on Dave's laptop, and Dave is on leave."
+    "I missed standup because I was fixing the printer, which is not my job, "
+    "and now it is."
 )
 
 
