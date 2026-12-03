@@ -1,9 +1,10 @@
-"""Emit the entry text the judge reads: one standup excuse line."""
+"""Emit one deadpan Slack excuse for missing 9AM standup (judge: wit + workplace realism)."""
 import os
 
+# Circular bureaucracy + mundane detail + understatement — class of R1 #1, original words.
 EXCUSE = (
-    "Missed 9AM: green-lit a phone hotfix in the elevator. "
-    "Build is green. You own the rollback thread until lunch."
+    "Security won't let me upstairs until my manager confirms I still work here, "
+    "and he's the one running standup, so I'm still in the lobby."
 )
 
 
