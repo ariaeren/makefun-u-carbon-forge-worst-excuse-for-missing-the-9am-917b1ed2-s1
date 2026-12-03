@@ -3,7 +3,7 @@
 import os
 
 EXCUSE = (
-    "I missed standup because I was on my third fix for the same bug."
+    "My calendar bot moved standup to 9:30 and then declined it on my behalf."
 )
 
 
