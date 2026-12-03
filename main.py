@@ -1,11 +1,11 @@
-"""Emit one deadpan Slack excuse for missing the 9AM standup."""
+"""One deadpan Slack sentence: worst excuse for missing the 9AM standup."""
 import os
 
-# Circular bureaucracy: security needs the manager who is inside the standup.
-# Mundane detail + understatement; no punchline. Same class as R1 #1, original words.
+# Rank-1 lever for final: wrong-context delayed reveal (Pure Proton class, original scene).
+# Beat 1 room label → beat 2 finished update → beat 3 contractors' daily / wrong floor.
 EXCUSE = (
-    "Security won't let me upstairs until my manager confirms I still work here, "
-    "and he's the one running standup, so I'm still in the lobby."
+    "I walked into the room labeled Standup, finished my update, and only then learned "
+    "it was the contractors' daily and I don't badge to that floor."
 )
 
 
