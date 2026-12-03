@@ -1,4 +1,7 @@
-"""Emit the entry text the judge reads: one deadpan Slack line for a missed 9AM standup."""
+"""Emit the entry text the judge reads: one deadpan Slack line for a missed 9AM standup.
+
+The judge reads the file contents as the whole entry, so the line ships exactly as written
+and stays inside the 280-character intake gate."""
 
 import os
 
