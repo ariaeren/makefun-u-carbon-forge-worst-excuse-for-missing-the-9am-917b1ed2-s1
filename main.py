@@ -1,17 +1,15 @@
-"""Emit the entry text the judge reads: one deadpan Slack line for a missed 9AM standup.
-
-The judge reads the file contents as the whole entry, so the line ships exactly as written
-and stays inside the 280-character intake gate."""
-
+"""Emit the entry text the judge reads: one standup excuse line."""
 import os
 
 EXCUSE = (
-    "My calendar bot moved standup to 9:30 and then declined it on my behalf."
+    "Missed 9AM: green-lit a phone hotfix in the elevator. "
+    "Build is green. You own the rollback thread until lunch."
 )
 
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as handle:
         handle.write(EXCUSE)
 
