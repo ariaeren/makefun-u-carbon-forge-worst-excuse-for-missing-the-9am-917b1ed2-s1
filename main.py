@@ -1,8 +1,8 @@
 """One deadpan Slack sentence: worst excuse for missing the 9AM standup."""
 import os
 
-# Rank-1 lever for final: wrong-context delayed reveal (Pure Proton class, original scene).
-# Beat 1 room label → beat 2 finished update → beat 3 contractors' daily / wrong floor.
+# Rank-1 lever: wrong-context delayed reveal (Pure Proton class, original scene).
+# Room label → finished update → contractors' daily / wrong floor. Deadpan, no punchline.
 EXCUSE = (
     "I walked into the room labeled Standup, finished my update, and only then learned "
     "it was the contractors' daily and I don't badge to that floor."
