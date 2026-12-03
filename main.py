@@ -2,6 +2,7 @@
 import os
 
 # Circular bureaucracy + mundane detail + understatement — class of R1 #1, original words.
+# Rank-1 lever: badge dead / lobby / manager-at-standup loop (deadpan, no punchline).
 EXCUSE = (
     "Security won't let me upstairs until my manager confirms I still work here, "
     "and he's the one running standup, so I'm still in the lobby."
